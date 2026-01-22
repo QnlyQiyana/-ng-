@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AI Fashion Try-On",
+  "description": "A sophisticated virtual fitting room that uses Gemini AI to swap clothes on models. Upload a photo of yourself (or a model) and a photo of a garment to see the magic happen.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
